@@ -1,0 +1,2 @@
+ID	LANGUAGE	DESCRIPTION
+ACCESSCRAFT_JOULE	EN	AccessCraft Joule Ruleset (SAP S/4HANA Cloud Private Edition)

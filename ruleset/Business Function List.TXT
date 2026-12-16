@@ -1,0 +1,80 @@
+FUNCTION_ID	LANGUAGE	DESCRIPTION	CROSS_SYSTEM
+ACJ_FIN_02	EN	Post and reverse accounting documents manually via Joule	S
+ACJ_O2C_01	EN	Maintain customer master data via Joule	S
+ACJ_O2C_04	EN	Maintain sales prices, discounts and free goods via Joule	S
+ACJ_O2C_07	EN	Maintain sales orders, returns and memo requests via Joule	S
+ACJ_O2C_09	EN	Create and process outbound deliveries via Joule	S
+ACJ_O2C_13	EN	Create, change and post billing documents and invoice lists via Joule	S
+ACJ_OPS_03	EN	Post stock movements without a purchase or sales document via Joule	S
+ACJ_P2P_01	EN	Maintain supplier master data via Joule	S
+ACJ_P2P_06	EN	Create and change purchase orders via Joule	S
+ACJ_P2P_10	EN	Post goods receipts for purchase orders via Joule	S
+ACJ_P2P_16	EN	Create supplier down payment requests via Joule	S
+ACJ_P2P_17	EN	Post manual outgoing payments via Joule	S
+ACJ_P2P_18	EN	Prepare and edit payment proposals via Joule	S
+ACJ_P2P_19	EN	Execute the automatic payment run via Joule	S
+ACJ_SYS_23	EN	Archive and destroy data via Joule	S
+ACJ_P2P_C01	EN	Create Business Partners via Joule	S
+ACJ_P2P_C02	EN	Edit Business Partners via Joule	S
+ACJ_P2P_C03	EN	Manage Business Partner Certificates via Joule	S
+ACJ_P2P_C04	EN	Edit Supplier via Joule	S
+ACJ_O2C_C01	EN	Edit Customer via Joule	S
+ACJ_P2P_C05	EN	Create Business Partners with Governance via Joule	S
+ACJ_P2P_C06	EN	Edit Business Partners with Governance via Joule	S
+ACJ_P2P_C07	EN	Create Business Partner with External Data Provider Reference Record via Joule	S
+ACJ_SYS_C01	EN	Destroying Archived Data via Joule	S
+ACJ_SYS_C02	EN	Destroying Data from the Database via Joule	S
+ACJ_OPS_C01	EN	AI-Assisted Defect Creation via Joule	S
+ACJ_OPS_C02	EN	Updating Change Record Information via Joule	S
+ACJ_O2C_C02	EN	Perform Sales Order Field Changes via Joule	S
+ACJ_O2C_C03	EN	Resolve Fulfillment Issues via Joule	S
+ACJ_O2C_C04	EN	Create Sales Documents with Reference via Joule	S
+ACJ_O2C_C05	EN	Perform Mass Change of Sales Orders via Joule	S
+ACJ_O2C_C06	EN	Create Billing Documents via Joule	S
+ACJ_O2C_C07	EN	Renewing Expiring Prices via Joule	S
+ACJ_O2C_C08	EN	Change Sales Quotations via Joule	S
+ACJ_O2C_C09	EN	Creating a Solution Quotation via Joule	S
+ACJ_O2C_C10	EN	Releasing and Accepting a Solution Quotation via Joule	S
+ACJ_O2C_C11	EN	Process Outbound Delivery Orders via Joule	S
+ACJ_OPS_C03	EN	Process Warehouse Orders via Joule	S
+ACJ_O2C_C12	EN	Manage Outbound Deliveries via Joule	S
+ACJ_OPS_C04	EN	Perform Business Operations on Freight Order via Joule	S
+ACJ_OPS_C05	EN	Perform Business Operations on Consignment Order via Joule	S
+ACJ_OPS_C06	EN	Post Goods Receipt without Reference via Joule	S
+ACJ_O2C_C13	EN	Fast Track Backorder Processing via Joule	S
+ACJ_O2C_C14	EN	Complete or Cancel Service Confirmations via Joule	S
+ACJ_O2C_C15	EN	Change Statuses of Service Orders and Service Order Items via Joule	S
+ACJ_O2C_C16	EN	Processing In-House Services via Joule	S
+ACJ_O2C_C17	EN	Updating Service Contract and Item Status via Joule	S
+ACJ_O2C_C18	EN	Renewing Expiring Service Contracts via Joule	S
+ACJ_P2P_C08	EN	Create Purchase Requisitions via Joule	S
+ACJ_P2P_C09	EN	Change Purchase Orders via Joule	S
+ACJ_P2P_C10	EN	Create Returns Purchase Orders via Joule	S
+ACJ_P2P_C11	EN	Quotation Comparison and Awarding via Joule	S
+ACJ_P2P_C12	EN	Manage Lean Service Entry Sheet via Joule	S
+ACJ_P2P_C13	EN	Create Single Payment via Joule	S
+ACJ_P2P_C14	EN	Manage Automatic Payments via Joule	S
+ACJ_P2P_C15	EN	Manage Supplier Line Items via Joule	S
+ACJ_P2P_C16	EN	Post Outgoing Payments via Joule	S
+ACJ_P2P_C17	EN	Down Payment and Manual Clearing via Joule	S
+ACJ_FIN_C01	EN	Clearing Single G/L Open Item via Joule	S
+ACJ_FIN_C02	EN	Manage Journal Entry Templates via Joule	S
+ACJ_FIN_C03	EN	Manage Recurring Journal Entries via Joule	S
+ACJ_P2P_C18	EN	Process Invoice Reminders via Joule	S
+ACJ_FIN_C04	EN	Manual Accrual Object Creation via Joule	S
+ACJ_O2C_C19	EN	Clarification Case via Joule	S
+ACJ_O2C_C20	EN	Billing Plan via Joule	S
+ACJ_O2C_C21	EN	Billing Request via Joule	S
+ACJ_O2C_C22	EN	Dispute Resolution via Joule	S
+ACJ_O2C_C23	EN	Payment Resolution via Joule	S
+ACJ_O2C_C24	EN	Creating a Subscription Order via Joule	S
+ACJ_O2C_C25	EN	Changing Subscription Contracts via Joule	S
+ACJ_P2P_C19	EN	Cash Management via Joule	S
+ACJ_FIN_C05	EN	Cost Center Budget Transfer via Joule	S
+ACJ_O2C_C26	EN	Manage Accounts Receivable via Joule	S
+ACJ_FIN_C06	EN	Create Direct Activity Allocation via Joule	S
+ACJ_FIN_C07	EN	Reassign Cost and Revenue via Joule	S
+ACJ_FIN_C08	EN	Manage Settlement for Service Documents via Joule	S
+ACJ_OPS_C07	EN	Perform Maintenance Jobs via Joule	S
+ACJ_OPS_C08	EN	Create and View Maintenance Events via Joule	S
+ACJ_OPS_C09	EN	Products, Resources, and Receipts in Production Planning and Detailed Scheduling via Joule	S
