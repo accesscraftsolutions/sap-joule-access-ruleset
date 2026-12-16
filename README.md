@@ -2,7 +2,9 @@
 
 A ruleset for answering one question on SAP S/4HANA Cloud Private Edition: **who could do what through Joule, and who would hold a segregation-of-duties conflict through it?**
 
-Joule acts with the user's own authorizations. When a user asks Joule to create a supplier or post a payment, Joule calls OData services on that user's behalf, and the usual authorization checks apply. So Joule access is ordinary access through a new door: the services behind each Joule capability, and the authorization objects those services check. This ruleset writes that down in a form an access-risk analysis can use.
+When Joule acts on behalf of a signed-in user, the user's identity is passed to the SAP system and the user's own authorizations decide what happens. SAP's reference architecture describes Joule calling the API "in the name of the user" (principal propagation) and receiving "a response based on the user access" ([SAP Architecture Center, Identity and Access Management for SAP Joule](https://architecture.learning.sap.com/docs/ref-arch/ea5d4f)). So when a user asks Joule to create a supplier or post a payment, the usual authorization checks apply to that user. In that case Joule access is ordinary access through a new door: the services behind each Joule capability, and the authorization objects those services check. This ruleset writes that down in a form an access-risk analysis can use.
+
+**Scope.** The ruleset covers that case only: Joule acting for a signed-in user, with principal propagation set up as SAP describes. It does not cover agents that run under their own identity without a user session, or integrations that reach the system through a technical user; their access is that identity's access and needs its own review.
 
 Version 2026-12-15. Published by [AccessCraft Solutions](https://accesscraftsolutions.com).
 
@@ -93,6 +95,7 @@ In the authorization rows, `OR` rows for the same object and field mean any one 
 ## What it does not do
 
 - It covers S/4HANA Cloud Private Edition as described in SAP's guide at the date above. New capabilities appear with each release.
+- It does not cover agents that act under their own identity, or access through a technical user (see Scope above).
 - It says who **could** act through Joule with their current authorizations. It does not say whether Joule is switched on for a user, or whether anyone did.
 - Organisational values (company code, plant and so on) are not part of the rules.
 - A ruleset is a starting point. Review the risks and levels against your own processes before you rely on the results.
