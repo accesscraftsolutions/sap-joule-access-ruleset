@@ -6,7 +6,7 @@ When Joule acts on behalf of a signed-in user, the user's identity is passed to 
 
 **Scope.** The ruleset covers that case only: Joule acting for a signed-in user, with principal propagation set up as SAP describes. It does not cover agents that run under their own identity without a user session, or integrations that reach the system through a technical user; their access is that identity's access and needs its own review.
 
-Version 2026-12-15. Published by [AccessCraft Solutions](https://accesscraftsolutions.com).
+Version 2026-12-17. Published by [AccessCraft Solutions](https://accesscraftsolutions.com).
 
 ## What is in it
 
@@ -81,7 +81,7 @@ The file names are kept exactly as an access-risk tool expects them, including t
 - `ACJ_<area>_Cnn`: a Joule capability.
 - `ACR_<area>_nnn_J`: an SoD risk through Joule.
 - `ACS_<area>_nnn_J`, `ACS_<area>_Cnnn_J`: a capability entry.
-- Areas: `P2P`, `O2C`, `FIN`, `OPS`, `SYS`.
+- Areas: `P2P`, `O2C`, `FIN`, `OPS`, `SYS`. An SoD risk whose two functions come from different areas has `X` in its ID; its business process is the one of its two areas where the damage lands.
 
 ### Reading the conditions
 

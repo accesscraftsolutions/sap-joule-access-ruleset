@@ -4,4 +4,3 @@ ACB_O2C	EN	Order to Cash
 ACB_FIN	EN	Finance and Controlling
 ACB_OPS	EN	Materials, Inventory and Operations
 ACB_SYS	EN	System Administration, Security and Development
-ACB_X	EN	Cross-Process
